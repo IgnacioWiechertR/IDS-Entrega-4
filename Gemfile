@@ -5,7 +5,7 @@ gem "rails", "~> 8.1.4"
 # The modern asset pipeline for Rails [https://github.com/rails/propshaft]
 gem "propshaft"
 # Use postgresql as the database for Active Record
-gem "pg", "~> 1.1"
+gem "pg", "~> 1.7"
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
 # Use JavaScript with ESM import maps [https://github.com/rails/importmap-rails]
@@ -45,7 +45,7 @@ gem "csv", "~> 3.3"
 gem "rails-i18n", "~> 8.1"
 
 # S3-compatible storage for Active Storage
-gem "aws-sdk-s3", "~> 1.233", require: false
+gem "aws-sdk-s3", "~> 1.247", require: false
 
 # Authentication [https://github.com/heartcombo/devise]
 gem "devise", "~> 5.0"
@@ -55,7 +55,7 @@ gem "devise-i18n", "~> 1.16"
 gem "cancancan", "~> 3.7"
 
 # Row-level multi-tenancy by university_id [https://github.com/ErwinM/acts_as_tenant]
-gem "acts_as_tenant", "~> 2.2"
+gem "acts_as_tenant", "~> 2.3"
 
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
